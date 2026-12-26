@@ -1,0 +1,10 @@
+{
+  "id": "continuum-sync",
+  "name": "Continuum Sync",
+  "version": "0.1.9",
+  "minAppVersion": "1.11.4",
+  "description": "Inspect vault files and connect to your own cloud storage.",
+  "author": "Committed Sins",
+  "authorUrl": "https://github.com/committed-sins",
+  "isDesktopOnly": false
+}

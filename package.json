@@ -1,0 +1,19 @@
+{
+  "name": "obsidian-plugin-continuum-sync",
+  "version": "0.1.9",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "esbuild src/main.ts --bundle --platform=browser --format=cjs --target=es2022 --external:obsidian --outfile=dist/main.js && node scripts/copy-manifest.mjs",
+    "check": "npm run typecheck && npm run build"
+  },
+  "dependencies": {
+    "minimatch": "11.0.9"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "obsidian": "1.14.4",
+    "typescript": "5.9.3"
+  }
+}
